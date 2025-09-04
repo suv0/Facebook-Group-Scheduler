@@ -1,2 +1,3 @@
-cd /d "C:\Users\shuvo\work\PET\FBGroupScheduler\client"
+@echo off
+cd /d "%~dp0"
 npx react-scripts start

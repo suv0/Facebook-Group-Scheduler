@@ -1,3 +1,3 @@
 @echo off
-cd /d "C:\Users\shuvo\work\PET\FBGroupScheduler\client"
+cd /d "%~dp0client"
 npm start

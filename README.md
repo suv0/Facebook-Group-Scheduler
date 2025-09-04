@@ -13,6 +13,16 @@ A comprehensive web application for managing and scheduling posts to multiple Fa
 
 ## Quick Start
 
+### Option 1: Automated Setup (Recommended)
+```bash
+# Windows
+setup.bat
+
+# Linux/Mac
+chmod +x setup.sh && ./setup.sh
+```
+
+### Option 2: Manual Setup
 1. **Install Dependencies**
    ```bash
    npm run install:all
@@ -28,6 +38,12 @@ A comprehensive web application for managing and scheduling posts to multiple Fa
    ```bash
    cd server
    cp .env.example .env
+   # Edit .env with your Facebook credentials
+
+   cd ../client
+   cp .env.example .env
+   # Edit .env with your Facebook App ID
+   ```
    # Edit .env with your Facebook credentials
    ```
 
